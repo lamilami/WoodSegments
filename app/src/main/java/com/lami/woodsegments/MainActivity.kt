@@ -400,7 +400,7 @@ private fun SegmentDiagram(r: SegmentResult, fmt: (Double) -> String) {
         // mitre angle at the left end
         centeredText(
             tm, deg(r.mitreAngle),
-            Offset(left + inset / 2 + 30f, top + sh / 2),
+            Offset(left + inset + 40.dp.toPx(), top + sh / 2),
             style.copy(fontWeight = FontWeight.Bold)
         )
     }

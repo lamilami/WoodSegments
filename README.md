@@ -5,6 +5,19 @@ Android калкулатор за сегментно струговане на �
 
 *English summary below.*
 
+## Изтегляне
+
+**[⬇ Изтегли WoodSegments.apk](https://github.com/lamilami/WoodSegments/releases/latest/download/WoodSegments.apk)** (Android 7.0+)
+
+Отворете файла на телефона и разрешете инсталиране от непознати източници, ако бъдете попитани.
+Всички версии са в [Releases](https://github.com/lamilami/WoodSegments/releases).
+
+<p>
+  <img src="docs/screenshot-1.png" width="260" alt="Входни данни и резултати">
+  <img src="docs/screenshot-2.png" width="260" alt="Диаграма на пръстена">
+  <img src="docs/screenshot-3.png" width="260" alt="Конична плоча и профил на стената">
+</p>
+
 ## Възможности
 
 ### Сегменти (пръстен)
@@ -69,6 +82,8 @@ Offline Android calculator for segmented woodturning, inspired by blocklayer.com
 - **Segmented rings:** mitre angle, outer and inner segment length, board width, strip length, ring and segment diagrams.
 - **Tapered staves:** edge bevel, taper, end cut, stave size and a wall profile.
 - **Units:** metric or inch with fractional display.
+
+**Download:** [WoodSegments.apk](https://github.com/lamilami/WoodSegments/releases/latest/download/WoodSegments.apk) (Android 7.0+).
 
 Build with `./gradlew assembleDebug`, test with `./gradlew testDebugUnitTest`.
 
