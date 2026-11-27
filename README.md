@@ -63,6 +63,13 @@ n = брой сегменти, φ = 180°/n, α = ъгъл на стената �
 
 Или отворете проекта в Android Studio.
 
+### Подписан release
+
+1. Копирайте `keystore.properties.example` като `keystore.properties` и попълнете пътя до ключа, паролите и alias-а. Файлът е в `.gitignore` и не се качва.
+2. Изпълнете `./gradlew assembleRelease`. Резултатът е `app/build/outputs/apk/release/app-release.apk`.
+
+Без `keystore.properties` се ползват променливите на средата `SIGNING_STORE_FILE`, `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS` и `SIGNING_KEY_PASSWORD`. Ако няма нито едното, release APK-то остава неподписано.
+
 ## Структура
 
 ```
